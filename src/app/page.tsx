@@ -70,7 +70,7 @@ export default function Home() {
       <h1>Browser Privacy Test Lab</h1>
 
       <pre>{JSON.stringify(data, null, 2)}</pre>
-      <pre>{JSON.stringify(ipDatax, null, 2)}</pre>
+      <pre>{JSON.stringify(ipDatax)}</pre>
     </main>
   );
 }
